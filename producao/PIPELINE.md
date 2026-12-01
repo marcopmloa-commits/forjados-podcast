@@ -109,3 +109,8 @@ Depois: `git add -A` (o .gitignore já exclui `saida/`), commit e push em `main`
 - A busca tem limite por hora ("Exceeded query limit"). Quando estourar, use a Pixabay. Os downloads de cdn.coverr.co não contam nesse limite.
 - Busque com termos simples em inglês (bed, gym, rain, skateboard). Frases longas costumam voltar vazias.
 - Nos vídeos de música, os clipes do Coverr ficam em `musica_clips/` com o prefixo `cv_`, e o `meta.json` registra `credito`.
+
+## Cortes de outros criadores (Ernesto Reis, autorizado segundo o dono)
+- Ritmo combinado: 1 música nossa e 2 cortes por dia. Link do TikTok → `yt-dlp -f "b[vcodec!=none][acodec!=none]/b"`. O formato "bv+ba" às vezes junta a música de fundo no lugar da fala, então confira a duração do áudio e a transcrição.
+- Transcreva, escolha 20 a 55 s que funcionem sozinhos (gancho na primeira frase e conclusão no fim; podem ser 2 ou 3 trechos emendados) e monte com `producao/scripts/cortes/corte.py src.mp4 "a-b,c-d" "GANCHO com <span>destaque</span>" saida.mp4`.
+- Layout dentro da área segura do TikTok: faixa preta no topo (0–530) com gancho em y≈262–420 e margem lateral de 110; crédito "🎙️ ERNESTO REIS" logo abaixo; vídeo reduzido para 864×1376 em (108,470), para a legenda embutida dele ficar acima de y≈1450. O app cobre o topo (0–230), a base (1450+) e a coluna de botões à direita. Sem @ do criador no vídeo nem na legenda do post (pedido do dono).
