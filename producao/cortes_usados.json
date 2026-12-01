@@ -1,8 +1,78 @@
 {
  "_nota": "IDs de vídeos do TikTok @ernestoreisfh já usados em cortes (não repetir). A tarefa diária acrescenta aqui.",
- "7711885910446443790": {"data": "2026-12-01", "corte": "c6", "tema": "tira um tempo pra você / descanso"},
- "7711102353381903630": {"data": "2026-12-01", "corte": "c7", "tema": "medrosos e covardes / coragem"},
- "7712190503470583054": {"data": "2026-12-01", "corte": "c8", "tema": "raiva / mudança começa quando cansa"},
- "7711049427275779342": {"data": "2026-12-01", "corte": "c9", "tema": "você está bem? / pedir ajuda"},
- "7711776240138538254": {"data": "2026-12-01", "corte": "c10", "tema": "medo da esposa no curso de comando"}
+ "7711885910446443790": {
+  "data": "2026-12-01",
+  "corte": "c6",
+  "tema": "tira um tempo pra você / descanso"
+ },
+ "7711102353381903630": {
+  "data": "2026-12-01",
+  "corte": "c7",
+  "tema": "medrosos e covardes / coragem"
+ },
+ "7712190503470583054": {
+  "data": "2026-12-01",
+  "corte": "c8",
+  "tema": "raiva / mudança começa quando cansa"
+ },
+ "7711049427275779342": {
+  "data": "2026-12-01",
+  "corte": "c9",
+  "tema": "você está bem? / pedir ajuda"
+ },
+ "7711776240138538254": {
+  "data": "2026-12-01",
+  "corte": "c10",
+  "tema": "medo da esposa no curso de comando"
+ },
+ "7694685482436873486": {
+  "data": "2026-12-01",
+  "corte": "c11",
+  "tema": "motivo / eu escolho"
+ },
+ "7701843887349943566": {
+  "data": "2026-12-01",
+  "corte": "c12",
+  "tema": "sofrer por antecipação / meias secas"
+ },
+ "7709924279999008014": {
+  "data": "2026-12-01",
+  "corte": "c13",
+  "tema": "descanso / troca de sentinela"
+ },
+ "7710300795400441102": {
+  "data": "2026-12-01",
+  "corte": "c14",
+  "tema": "liderança / esporro"
+ },
+ "7711423868283407630": {
+  "data": "2026-12-01",
+  "corte": "c15",
+  "tema": "não desistir / selva e bússola"
+ },
+ "7713716164072869134": {
+  "data": "2026-12-01",
+  "corte": "c16",
+  "tema": "evoluir / sentir"
+ },
+ "7714037637044096269": {
+  "data": "2026-12-01",
+  "corte": "c17",
+  "tema": "fazer o certo / pipa"
+ },
+ "7714366777991482654": {
+  "data": "2026-12-01",
+  "corte": "c18",
+  "tema": "disciplina é liberdade / filme"
+ },
+ "7713301434481134862": {
+  "data": "2026-12-01",
+  "corte": null,
+  "tema": "pulado: post de fotos, sem vídeo"
+ },
+ "7712550988439227662": {
+  "data": "2026-12-01",
+  "corte": null,
+  "tema": "pulado: termina em propaganda de Black Friday (o começo serve, se precisar)"
+ }
 }
