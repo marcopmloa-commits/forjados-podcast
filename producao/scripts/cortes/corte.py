@@ -4,7 +4,7 @@ src, segs, hook, out = sys.argv[1:5]
 # 5º argumento opcional: recorte próprio (ex.: vídeo horizontal com faixa preta "crop=600:956:240:482")
 PRE = ((sys.argv[5] + ",") if len(sys.argv) > 5 else "scale=1080:1920,crop=1080:1500:0:150,") + "scale=w='trunc(min(778,iw*1080/ih)/2)*2':h='trunc(min(1080,ih*778/iw)/2)*2',pad=778:1080:(ow-iw)/2:(oh-ih)/4:black"
 W = os.path.dirname(os.path.abspath(out)); OV = os.path.abspath(out)[:-4] + '_overlay';  # um por saída: renders em paralelo não se misturam
- SCR = '/home/user/forjados-podcast/producao/scripts'
+SCR = '/home/user/forjados-podcast/producao/scripts'
 html = open(''+os.path.join(os.path.dirname(os.path.abspath(__file__)),'overlay.html')+'').read()
 import re
 html = re.sub(r'<div class="hook">.*?</div>', f'<div class="hook">{hook}</div>', html, flags=re.S)
